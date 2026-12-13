@@ -36,8 +36,16 @@ Alerta con umbral de 30 ciclos (fijado antes de entrenar): de 25 motores en zona
 
 ## Cómo reproducir
 
+Ejecuta todo desde la raíz del repositorio (las rutas a `data/` son relativas). Los datos de NASA no se incluyen: descárgalos y déjalos en `data/` como se indica arriba.
+
 ```
-pip install pandas scikit-learn matplotlib
-python analysis.py
-python charts.py
+pip install -r requirements.txt
+python analysis.py   # genera results.json y preds_test.csv
+python charts.py     # genera los gráficos (requiere preds_test.csv)
 ```
+
+Las versiones en `requirements.txt` son las usadas para obtener los resultados reportados; la semilla fija (`SEED = 7`) hace el entrenamiento reproducible.
+
+## Licencia
+
+MIT. Ver `LICENSE`.
