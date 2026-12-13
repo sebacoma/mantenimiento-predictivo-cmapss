@@ -1,0 +1,73 @@
+{
+  "cv": {
+    "baseline_constante": {
+      "rmse_media": 44.70018164166677,
+      "rmse_std": 0.017098923077265814
+    },
+    "ridge_sensores": {
+      "rmse_media": 21.634267450663902,
+      "rmse_std": 1.375636195756633
+    },
+    "gbm_ventanas": {
+      "rmse_media": 15.631012642168386,
+      "rmse_std": 0.3576229734283266
+    }
+  },
+  "test": {
+    "baseline_constante": {
+      "rmse": 49.20335354424533,
+      "mae": 38.01,
+      "nasa_score": 166491.3413136251,
+      "criticos_reales": 25,
+      "alertas": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 25,
+      "recall": 0.0,
+      "precision": 0.0
+    },
+    "ridge_sensores": {
+      "rmse": 20.577661644000614,
+      "mae": 16.36269986161358,
+      "nasa_score": 1225.0448424344909,
+      "criticos_reales": 25,
+      "alertas": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 16,
+      "recall": 0.36,
+      "precision": 1.0
+    },
+    "gbm_ventanas": {
+      "rmse": 15.85938812952399,
+      "mae": 11.81142811545736,
+      "nasa_score": 546.2309347480451,
+      "criticos_reales": 25,
+      "alertas": 19,
+      "tp": 18,
+      "fp": 1,
+      "fn": 7,
+      "recall": 0.72,
+      "precision": 0.9473684210526315
+    }
+  },
+  "meta": {
+    "motores_train": 100,
+    "filas_train": 20631,
+    "motores_test": 100,
+    "sensores_total": 21,
+    "sensores_descartados": [
+      "s1",
+      "s10",
+      "s16",
+      "s18",
+      "s19",
+      "s5"
+    ],
+    "sensores_usados": 15,
+    "cap": 125,
+    "umbral_critico": 30,
+    "ventana": 10,
+    "mediana_ciclos_vida_train": 199.0
+  }
+}
